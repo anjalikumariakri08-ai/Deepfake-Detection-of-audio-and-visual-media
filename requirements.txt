@@ -1,0 +1,55 @@
+```txt
+# Core Python
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+tqdm
+
+# Deep Learning
+torch
+torchvision
+torchaudio
+transformers
+timm
+
+# Audio Processing
+librosa
+soundfile
+audioread
+
+# Video Processing
+opencv-python
+ffmpeg-python
+Pillow
+facenet-pytorch
+
+# Data Processing
+h5py
+pyarrow
+
+# API / Backend
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+# Frontend / Dashboard
+streamlit
+plotly
+
+# Utilities
+PyYAML
+joblib
+requests
+
+# Testing
+pytest
+pytest-cov
+
+# Notebook Environment
+jupyter
+ipykernel
+ipywidgets

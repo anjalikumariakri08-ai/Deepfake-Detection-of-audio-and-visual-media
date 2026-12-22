@@ -1,0 +1,29 @@
+```gitignore
+# Never upload dataset
+data/
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sensitive information
+.env
+.env.*
+
+# Temporary files
+logs/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+```

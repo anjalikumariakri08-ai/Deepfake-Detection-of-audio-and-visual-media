@@ -1,0 +1,23 @@
+{
+    "checkpoint_epoch": 8,
+    "evaluation_samples": 71237,
+    "bonafide_samples": 7355,
+    "spoof_samples": 63882,
+    "threshold": 0.45,
+    "accuracy": 0.6345157712986229,
+    "precision": 0.9998151082937137,
+    "recall": 0.5925456310071695,
+    "f1_score": 0.7440978160445048,
+    "roc_auc": 0.9639040963336315,
+    "equal_error_rate": 0.10236214114266719,
+    "confusion_matrix": [
+        [
+            7348,
+            7
+        ],
+        [
+            26029,
+            37853
+        ]
+    ]
+}
